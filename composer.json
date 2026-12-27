@@ -1,0 +1,57 @@
+{
+    "name": "hitechcloud/pki-laravel",
+    "description": "Laravel integration for the HiTechCloud Private PKI — Public Repository SDK",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["hitechcloud", "pki", "laravel", "sdk"],
+    "homepage": "https://developers.hitechcloud.vn/sdk",
+    "authors": [
+        {"name": "HiTechCloud", "email": "support@hitechcloud.vn"}
+    ],
+    "support": {
+        "issues": "https://github.com/hitechcloudvn/hitechcloud-pki-laravel/issues",
+        "source": "https://github.com/hitechcloudvn/hitechcloud-pki-laravel",
+        "docs": "https://developers.hitechcloud.vn/sdk"
+    },
+    "repositories": [
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-pki-sdk"},
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "hitechcloud/pki-sdk": "^0.1",
+        "hitechcloud/laravel-core": "^0.1",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Pki\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Pki\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HiTechCloud\\Laravel\\Pki\\PkiServiceProvider"
+            ],
+            "aliases": {
+                "HiTechCloudPki": "HiTechCloud\\Laravel\\Pki\\Facades\\Pki"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
